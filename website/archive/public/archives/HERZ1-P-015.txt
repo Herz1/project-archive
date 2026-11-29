@@ -1,0 +1,19 @@
+﻿HERZ1 · PUBLIC PROJECT ARCHIVE
+P-015 / 爱弥斯应援站
+aemeath-fan-site
+
+语言：JavaScript
+最近推送：2026-11-29
+仓库：Herz1/aemeath-fan-site
+状态：在线可访问
+
+《鸣潮》爱弥斯非官方三语（中 / 日 / 英）应援站。
+
+项目说明
+1. 纯静态页面，支持中文、日语与英语界面及语音独立切换。
+2. 整合影像、年表、故事考据、三语语音台词、音乐试听与画廊，通过 GitHub Pages 发布。
+
+源码：https://github.com/Herz1/aemeath-fan-site
+在线演示：https://herz1.github.io/aemeath-fan-site/
+
+公开数据同步：2026-11-29T17:24:17.490Z

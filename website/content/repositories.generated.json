@@ -1,8 +1,52 @@
 {
   "owner": "Herz1",
-  "syncedAt": "2026-10-29T18:18:43.907Z",
+  "syncedAt": "2026-11-29T17:24:17.490Z",
   "source": "GitHub REST /users/Herz1/repos (public, owner)",
   "repositories": [
+    {
+      "id": 1442021550,
+      "nodeId": "R_kgDOVfOArg",
+      "name": "aemeath-fan-site",
+      "fullName": "Herz1/aemeath-fan-site",
+      "description": "Unofficial trilingual fan site for Aemeath (爱弥斯 / エイメス) from Wuthering Waves",
+      "url": "https://github.com/Herz1/aemeath-fan-site",
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 41272,
+      "defaultBranch": "main",
+      "createdAt": "2026-11-01T16:39:55Z",
+      "pushedAt": "2026-11-29T03:55:53Z",
+      "updatedAt": "2026-11-02T05:45:43Z",
+      "license": null,
+      "empty": false
+    },
+    {
+      "id": 1442073910,
+      "nodeId": "R_kgDOVfRNNg",
+      "name": "denia-fan-site",
+      "fullName": "Herz1/denia-fan-site",
+      "description": "Unofficial fan site for Denia (达妮娅 / ダーニャ) from Wuthering Waves · До свидания · 直到下次再见",
+      "url": "https://github.com/Herz1/denia-fan-site",
+      "homepage": "https://herz1.github.io/denia-fan-site/",
+      "fork": false,
+      "archived": false,
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 13538,
+      "defaultBranch": "main",
+      "createdAt": "2026-11-01T17:39:14Z",
+      "pushedAt": "2026-11-01T17:39:32Z",
+      "updatedAt": "2026-11-01T17:39:46Z",
+      "license": null,
+      "empty": false
+    },
     {
       "id": 1433998191,
       "nodeId": "R_kgDOVXkTbw",
@@ -22,7 +66,8 @@
       "createdAt": "2026-10-26T06:37:39Z",
       "pushedAt": "2026-10-28T06:49:33Z",
       "updatedAt": "2026-10-27T07:58:53Z",
-      "license": "MIT"
+      "license": "MIT",
+      "empty": false
     },
     {
       "id": 1352082666,
@@ -41,9 +86,10 @@
       "size": 3203,
       "defaultBranch": "main",
       "createdAt": "2026-08-31T06:37:38Z",
-      "pushedAt": "2026-10-27T18:38:12Z",
+      "pushedAt": "2026-11-14T09:53:09Z",
       "updatedAt": "2026-08-31T06:38:59Z",
-      "license": null
+      "license": null,
+      "empty": false
     },
     {
       "id": 563797999,
@@ -85,7 +131,30 @@
       "createdAt": "2026-09-24T04:03:33Z",
       "pushedAt": "2026-10-07T11:24:14Z",
       "updatedAt": "2026-09-24T11:49:39Z",
-      "license": null
+      "license": null,
+      "empty": false
+    },
+    {
+      "id": 1444204132,
+      "nodeId": "R_kgDOVhTOZA",
+      "name": "Herz1",
+      "fullName": "Herz1/Herz1",
+      "description": "My little corner of GitHub: code, curiosity and contribution games.",
+      "url": "https://github.com/Herz1/Herz1",
+      "homepage": null,
+      "fork": false,
+      "archived": false,
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "size": 1634,
+      "defaultBranch": "main",
+      "createdAt": "2026-11-03T11:36:13Z",
+      "pushedAt": "2026-11-29T01:16:01Z",
+      "updatedAt": "2026-11-14T09:52:57Z",
+      "license": null,
+      "empty": false
     },
     {
       "id": 869884723,
@@ -104,9 +173,10 @@
       "size": 4668,
       "defaultBranch": "main",
       "createdAt": "2024-10-09T04:14:16Z",
-      "pushedAt": "2026-10-27T16:56:10Z",
+      "pushedAt": "2026-11-14T09:53:06Z",
       "updatedAt": "2026-08-25T14:49:01Z",
-      "license": "MIT"
+      "license": "MIT",
+      "empty": false
     },
     {
       "id": 818669550,
@@ -127,7 +197,8 @@
       "createdAt": "2024-06-22T14:04:43Z",
       "pushedAt": "2026-10-07T11:24:38Z",
       "updatedAt": "2024-06-22T14:04:43Z",
-      "license": "Apache-2.0"
+      "license": "Apache-2.0",
+      "empty": false
     },
     {
       "id": 1346274321,
@@ -146,9 +217,10 @@
       "size": 3730,
       "defaultBranch": "main",
       "createdAt": "2026-08-25T15:01:48Z",
-      "pushedAt": "2026-10-27T16:56:52Z",
+      "pushedAt": "2026-11-14T09:53:02Z",
       "updatedAt": "2026-09-19T06:24:17Z",
-      "license": "MIT"
+      "license": "MIT",
+      "empty": false
     },
     {
       "id": 1435518762,
@@ -167,9 +239,10 @@
       "size": 123,
       "defaultBranch": "main",
       "createdAt": "2026-10-27T09:32:46Z",
-      "pushedAt": "2026-10-27T18:14:06Z",
+      "pushedAt": "2026-11-14T09:54:12Z",
       "updatedAt": "2026-10-27T09:42:56Z",
-      "license": null
+      "license": null,
+      "empty": false
     },
     {
       "id": 725645939,
@@ -211,28 +284,30 @@
       "createdAt": "2026-10-29T09:54:55Z",
       "pushedAt": "2026-10-29T14:15:09Z",
       "updatedAt": "2026-10-29T10:14:30Z",
-      "license": null
+      "license": null,
+      "empty": false
     },
     {
       "id": 1438623955,
       "nodeId": "R_kgDOVb-o0w",
       "name": "project-archive",
       "fullName": "Herz1/project-archive",
-      "description": "Source-preserving RhineLabUI × Eidolon-SC skill, integration kit, and future personal project homepage.",
+      "description": "Herz1 public projects homepage, RhineLabUI + Eidolon-SC preserved source, reusable Skill and integration kit",
       "url": "https://github.com/Herz1/project-archive",
-      "homepage": null,
+      "homepage": "https://herz1.github.io/project-archive/",
       "fork": false,
       "archived": false,
       "language": "TypeScript",
       "topics": [],
       "stars": 0,
       "forks": 0,
-      "size": 48907,
+      "size": 53414,
       "defaultBranch": "main",
       "createdAt": "2026-10-29T15:41:56Z",
-      "pushedAt": "2026-10-29T15:57:08Z",
-      "updatedAt": "2026-10-29T15:48:02Z",
-      "license": "AGPL-3.0"
+      "pushedAt": "2026-10-29T19:26:04Z",
+      "updatedAt": "2026-10-29T19:26:11Z",
+      "license": "AGPL-3.0",
+      "empty": false
     },
     {
       "id": 818689495,
@@ -253,7 +328,8 @@
       "createdAt": "2024-06-22T15:11:45Z",
       "pushedAt": "2025-12-02T00:11:03Z",
       "updatedAt": "2024-06-22T15:12:19Z",
-      "license": "MIT"
+      "license": "MIT",
+      "empty": false
     },
     {
       "id": 871531036,
@@ -274,7 +350,8 @@
       "createdAt": "2024-10-12T08:10:40Z",
       "pushedAt": "2024-10-12T08:19:46Z",
       "updatedAt": "2024-10-12T08:17:55Z",
-      "license": null
+      "license": null,
+      "empty": false
     },
     {
       "id": 1383536412,

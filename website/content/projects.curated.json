@@ -95,7 +95,7 @@
       "线上未配置的追番 API 保留明确提示，不作为已启用功能展示。"
     ],
     "status": "在线可访问",
-    "featured": true,
+    "featured": false,
     "demo": "https://herz1.github.io/"
   },
   "denia-waiting-for-you": {
@@ -121,14 +121,14 @@
     "name": "音乐与影像",
     "category": "音乐与创作",
     "color": "#e4ad82",
-    "summary": "保存音频文件与歌词文档的音乐创作仓库。",
+    "summary": "存放歌曲音频与歌词素材的仓库，作为后续 MV 制作的起点。",
     "tags": [
       "音频",
-      "歌词文档"
+      "歌词素材"
     ],
     "highlights": [
-      "当前公开文件包括音频、歌词文档与 README。",
-      "本页仅提供仓库入口，不虚构在线 MV 播放器。"
+      "当前公开文件仅包含 README.md、lyrics.md 与一首 mp3 音频。",
+      "作为歌曲与歌词素材存档及 MV 制作起点，不虚构在线 MV 播放器。"
     ],
     "status": "创作记录"
   },
@@ -244,5 +244,63 @@
       "项目用途尚未说明，按原始公开信息保留。"
     ],
     "status": "空仓库"
+  },
+  "aemeath-fan-site": {
+    "archiveId": "P-015",
+    "name": "爱弥斯应援站",
+    "category": "音乐与创作",
+    "color": "#9fc7e8",
+    "summary": "《鸣潮》爱弥斯非官方三语（中 / 日 / 英）应援站。",
+    "tags": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "静态网站"
+    ],
+    "highlights": [
+      "纯静态页面，支持中文、日语与英语界面及语音独立切换。",
+      "整合影像、年表、故事考据、三语语音台词、音乐试听与画廊，通过 GitHub Pages 发布。"
+    ],
+    "status": "在线可访问",
+    "featured": true,
+    "demo": "https://herz1.github.io/aemeath-fan-site/"
+  },
+  "denia-fan-site": {
+    "archiveId": "P-016",
+    "name": "达妮娅应援站",
+    "category": "音乐与创作",
+    "color": "#e5b8c8",
+    "summary": "《鸣潮》达妮娅非官方应援站，До свидания · 直到下次再见。",
+    "tags": [
+      "HTML",
+      "JavaScript",
+      "静态网站"
+    ],
+    "highlights": [
+      "包含五章长卷首页、二创区、达妮娅日报与相册画廊等静态页面。",
+      "官方影像与 B 站二创支持按需页内播放，pixiv 插画经官方分享卡片展示。"
+    ],
+    "status": "在线可访问",
+    "featured": true,
+    "demo": "https://herz1.github.io/denia-fan-site/"
+  },
+  "Herz1": {
+    "archiveId": "P-017",
+    "name": "GitHub 主页 · HZ-0283",
+    "category": "个人网站",
+    "color": "#b83b32",
+    "summary": "GitHub 个人主页 README，装帧成一张同人限定 CD：曲目单、隐藏轨与奥付。",
+    "tags": [
+      "Python",
+      "SVG",
+      "GitHub Profile"
+    ],
+    "highlights": [
+      "采用同人限定 CD 装帧主题，与本站共用目录编号 HZ-0283 与朱红侧标色。",
+      "由脚本自动刷新公开统计与贡献图动画，并与项目档案馆互相跳转。"
+    ],
+    "status": "在线可访问",
+    "featured": false,
+    "demo": "https://github.com/Herz1"
   }
 }

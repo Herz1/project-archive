@@ -15,5 +15,6 @@ export default function About() {
   <p>完整来源、固定提交、逐文件校验清单与第三方许可证保存在 <a href="https://github.com/Herz1/project-archive">本站公开源码仓库</a>。本站适配代码以 AGPL-3.0-or-later 分发；上游和第三方文件保留各自许可。</p>
   <h2>访问与本地记录</h2>
   <p>无需登录。页面不接入 AI 对话、支付或用户账号；收藏与终端设置使用当前浏览器的本地存储。项目资料来自公开 GitHub 数据与仓库 README，链接指向各自维护的源码和已确认的演示地址。</p>
+  <p><a href="https://github.com/Herz1" target="_blank" rel="noopener noreferrer">GitHub 主页（同人 CD 装帧版）↗</a></p>
  </main>;
 }

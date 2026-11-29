@@ -1,0 +1,19 @@
+﻿HERZ1 · PUBLIC PROJECT ARCHIVE
+P-017 / GitHub 主页 · HZ-0283
+Herz1
+
+语言：Python
+最近推送：2026-11-29
+仓库：Herz1/Herz1
+状态：在线可访问
+
+GitHub 个人主页 README，装帧成一张同人限定 CD：曲目单、隐藏轨与奥付。
+
+项目说明
+1. 采用同人限定 CD 装帧主题，与本站共用目录编号 HZ-0283 与朱红侧标色。
+2. 由脚本自动刷新公开统计与贡献图动画，并与项目档案馆互相跳转。
+
+源码：https://github.com/Herz1/Herz1
+在线演示：https://github.com/Herz1
+
+公开数据同步：2026-11-29T17:24:17.490Z

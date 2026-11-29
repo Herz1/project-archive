@@ -43,7 +43,7 @@
       "empty": false,
       "license": "AGPL-3.0",
       "createdAt": "2026-10-29T15:41:56Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-002",
@@ -52,7 +52,7 @@
       "en": "ensei-techo",
       "department": "TypeScript",
       "category": "应用与实验",
-      "date": "2026-10-27",
+      "date": "2026-11-14",
       "lead": "Herz1/ensei-techo",
       "clearance": "应用工程",
       "abstract": "面向赴日观演用户的演出发现与远征行程管理应用，整合官方购票跳转、场馆交通、地图探索与收藏。",
@@ -76,7 +76,7 @@
       "empty": false,
       "license": null,
       "createdAt": "2026-08-31T06:37:38Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-003",
@@ -85,7 +85,7 @@
       "en": "kaeri-yagi-fan-site-development",
       "department": "TypeScript",
       "category": "音乐与创作",
-      "date": "2026-10-27",
+      "date": "2026-11-14",
       "lead": "Herz1/kaeri-yagi-fan-site-development",
       "clearance": "在线可访问",
       "abstract": "八木海莉非官方应援站，保留原站页面、素材、动效、音乐试听与互动，并迁移到 GitHub Pages。",
@@ -107,7 +107,7 @@
       "empty": false,
       "license": null,
       "createdAt": "2026-10-27T09:32:46Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-004",
@@ -116,7 +116,7 @@
       "en": "hrez1yun",
       "department": "JavaScript",
       "category": "个人网站",
-      "date": "2026-10-27",
+      "date": "2026-11-14",
       "lead": "Herz1/hrez1yun",
       "clearance": "在线可访问",
       "abstract": "东方 Project 风格的纯静态个人博客，以幻想乡、昼夜场景、弹幕和细腻的阅读交互组织日常记录。",
@@ -139,7 +139,7 @@
       "empty": false,
       "license": "MIT",
       "createdAt": "2026-08-25T15:01:48Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-005",
@@ -148,7 +148,7 @@
       "en": "herz1.github.io",
       "department": "HTML",
       "category": "个人网站",
-      "date": "2026-10-27",
+      "date": "2026-11-14",
       "lead": "Herz1/herz1.github.io",
       "clearance": "在线可访问",
       "abstract": "致敬《玉子市场》治愈气质的静态个人博客，以手绘 SVG 商店街、昼夜场景和日常文章构成站点。",
@@ -172,7 +172,7 @@
       "empty": false,
       "license": "MIT",
       "createdAt": "2024-10-09T04:14:16Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-006",
@@ -204,7 +204,7 @@
       "empty": false,
       "license": "MIT",
       "createdAt": "2026-10-26T06:37:39Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-007",
@@ -216,17 +216,17 @@
       "date": "2026-10-29",
       "lead": "Herz1/music-mv",
       "clearance": "创作记录",
-      "abstract": "保存音频文件与歌词文档的音乐创作仓库。",
+      "abstract": "存放歌曲音频与歌词素材的仓库，作为后续 MV 制作的起点。",
       "findings": [
-        "当前公开文件包括音频、歌词文档与 README。",
-        "本页仅提供仓库入口，不虚构在线 MV 播放器。"
+        "当前公开文件仅包含 README.md、lyrics.md 与一首 mp3 音频。",
+        "作为歌曲与歌词素材存档及 MV 制作起点，不虚构在线 MV 播放器。"
       ],
       "source": "https://github.com/Herz1/music-mv",
       "url": "https://github.com/Herz1/music-mv",
       "demo": null,
       "tags": [
         "音频",
-        "歌词文档"
+        "歌词素材"
       ],
       "stars": 0,
       "fork": false,
@@ -234,7 +234,7 @@
       "empty": false,
       "license": null,
       "createdAt": "2026-10-29T09:54:55Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-008",
@@ -264,7 +264,7 @@
       "empty": false,
       "license": null,
       "createdAt": "2026-09-24T04:03:33Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-009",
@@ -293,7 +293,7 @@
       "empty": false,
       "license": null,
       "createdAt": "2026-09-23T13:47:48Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-010",
@@ -324,7 +324,7 @@
       "empty": false,
       "license": "Apache-2.0",
       "createdAt": "2024-06-22T14:04:43Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-011",
@@ -353,7 +353,7 @@
       "empty": false,
       "license": null,
       "createdAt": "2024-10-12T08:10:40Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-012",
@@ -383,7 +383,7 @@
       "empty": false,
       "license": "MIT",
       "createdAt": "2024-06-22T15:11:45Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-013",
@@ -413,7 +413,7 @@
       "empty": true,
       "license": null,
       "createdAt": "2023-11-30T15:23:27Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     },
     {
       "id": "P-014",
@@ -442,7 +442,101 @@
       "empty": true,
       "license": null,
       "createdAt": "2022-11-09T11:06:44Z",
-      "syncedAt": "2026-10-29T18:18:43.907Z"
+      "syncedAt": "2026-11-29T17:24:17.490Z"
+    },
+    {
+      "id": "P-015",
+      "repoId": 1442021550,
+      "title": "爱弥斯应援站",
+      "en": "aemeath-fan-site",
+      "department": "JavaScript",
+      "category": "音乐与创作",
+      "date": "2026-11-29",
+      "lead": "Herz1/aemeath-fan-site",
+      "clearance": "在线可访问",
+      "abstract": "《鸣潮》爱弥斯非官方三语（中 / 日 / 英）应援站。",
+      "findings": [
+        "纯静态页面，支持中文、日语与英语界面及语音独立切换。",
+        "整合影像、年表、故事考据、三语语音台词、音乐试听与画廊，通过 GitHub Pages 发布。"
+      ],
+      "source": "https://github.com/Herz1/aemeath-fan-site",
+      "url": "https://github.com/Herz1/aemeath-fan-site",
+      "demo": "https://herz1.github.io/aemeath-fan-site/",
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "静态网站"
+      ],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "empty": false,
+      "license": null,
+      "createdAt": "2026-11-01T16:39:55Z",
+      "syncedAt": "2026-11-29T17:24:17.490Z"
+    },
+    {
+      "id": "P-016",
+      "repoId": 1442073910,
+      "title": "达妮娅应援站",
+      "en": "denia-fan-site",
+      "department": "HTML",
+      "category": "音乐与创作",
+      "date": "2026-11-01",
+      "lead": "Herz1/denia-fan-site",
+      "clearance": "在线可访问",
+      "abstract": "《鸣潮》达妮娅非官方应援站，До свидания · 直到下次再见。",
+      "findings": [
+        "包含五章长卷首页、二创区、达妮娅日报与相册画廊等静态页面。",
+        "官方影像与 B 站二创支持按需页内播放，pixiv 插画经官方分享卡片展示。"
+      ],
+      "source": "https://github.com/Herz1/denia-fan-site",
+      "url": "https://github.com/Herz1/denia-fan-site",
+      "demo": "https://herz1.github.io/denia-fan-site/",
+      "tags": [
+        "HTML",
+        "JavaScript",
+        "静态网站"
+      ],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "empty": false,
+      "license": null,
+      "createdAt": "2026-11-01T17:39:14Z",
+      "syncedAt": "2026-11-29T17:24:17.490Z"
+    },
+    {
+      "id": "P-017",
+      "repoId": 1444204132,
+      "title": "GitHub 主页 · HZ-0283",
+      "en": "Herz1",
+      "department": "Python",
+      "category": "个人网站",
+      "date": "2026-11-29",
+      "lead": "Herz1/Herz1",
+      "clearance": "在线可访问",
+      "abstract": "GitHub 个人主页 README，装帧成一张同人限定 CD：曲目单、隐藏轨与奥付。",
+      "findings": [
+        "采用同人限定 CD 装帧主题，与本站共用目录编号 HZ-0283 与朱红侧标色。",
+        "由脚本自动刷新公开统计与贡献图动画，并与项目档案馆互相跳转。"
+      ],
+      "source": "https://github.com/Herz1/Herz1",
+      "url": "https://github.com/Herz1/Herz1",
+      "demo": "https://github.com/Herz1",
+      "tags": [
+        "Python",
+        "SVG",
+        "GitHub Profile"
+      ],
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "empty": false,
+      "license": null,
+      "createdAt": "2026-11-03T11:36:13Z",
+      "syncedAt": "2026-11-29T17:24:17.490Z"
     }
   ]
 }

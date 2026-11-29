@@ -1,0 +1,69 @@
+[
+  {
+    "track": "00-1",
+    "code": "wuwa-web-world",
+    "name": "鸣潮 Web 3D 开放世界",
+    "summary": "Three.js 实时场景与角色实模。",
+    "tags": [
+      "Three.js",
+      "TypeScript"
+    ]
+  },
+  {
+    "track": "00-2",
+    "code": "tokyo-after-dark",
+    "name": "东京深夜",
+    "summary": "居民、交通与电车时刻表的夜间城市模拟。",
+    "tags": [
+      "TypeScript",
+      "Simulation"
+    ]
+  },
+  {
+    "track": "00-3",
+    "code": "showa-era-museum",
+    "name": "昭和町屋博物馆",
+    "summary": "架空昭和小镇、主题展馆与集章。",
+    "tags": [
+      "TypeScript"
+    ]
+  },
+  {
+    "track": "00-4",
+    "code": "manga-localization-pipeline",
+    "name": "漫画汉化管线",
+    "summary": "按页映射、断点续作与质量核验。",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "track": "00-5",
+    "code": "kaibun-director",
+    "name": "怪文书导演台",
+    "summary": "同人短视频的半自动 / 全自动制作台。",
+    "tags": [
+      "Python",
+      "Agents"
+    ]
+  },
+  {
+    "track": "00-6",
+    "code": "283-story-studio",
+    "name": "283 Story Studio",
+    "summary": "AI 辅助的同人故事与视觉小说管线。",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "track": "00-7",
+    "code": "agent-trio",
+    "name": "三方协作工具链",
+    "summary": "Claude 总监、Gemini 审查、Codex 执行的本地多智能体编排。",
+    "tags": [
+      "Node.js",
+      "Agents"
+    ]
+  }
+]
